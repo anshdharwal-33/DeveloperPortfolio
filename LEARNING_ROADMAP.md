@@ -191,7 +191,7 @@ I will adjust these targets to match examination dates, lab deadlines and the ac
 ## 5. Mentorship
 
 **Planned mentor:** A CSE faculty member or senior student with experience in software development.  
-**Name:** [Add the name after asking the faculty member or senior student]
+**Name:** Dr. Feroz Ahmed
 
 **What I plan to ask for**
 - Advice on choosing projects suitable for my current level.
