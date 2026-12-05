@@ -6,7 +6,7 @@
 | Component | Specification |
 |---|---|
 | CPU Model | AMD EPYC 7501 32-Core Processor |
-| CPU Cores | 18 Cores|
+| CPU Cores | 3 Cores|
 | Total RAM | 3.8Gi |
 | Available RAM | 2.2Gi |
 | Primary Storage | 3.3G |
