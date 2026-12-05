@@ -1,4 +1,5 @@
 
+
 # System Profile
 
 ## Hardware and Operating System
@@ -6,12 +7,10 @@
 | Component | Specification |
 |---|---|
 | CPU Model | AMD EPYC 7501 32-Core Processor |
-| CPU Cores | 3 Cores|
-| Total RAM | 3.8Gi |
-| Total RAM | 3.86Gi |
->>>>>>> 99d837c (docs: correct CPU core count)
-| Available RAM | 2.2Gi |
-| Primary Storage | 3.3G |
+| CPU Cores | 3 Cores |
+| Total RAM | 3.8 GiB |
+| Available RAM | 2.4 GiB |
+| Primary Storage | 3.3 GB |
 | Storage Type | Virtual disk |
 | Operating System | Ubuntu (online virtual environment) |
 | Kernel Version | 7.3 |
@@ -28,7 +27,7 @@ Divide the decimal number by 2 repeatedly:
 9 ÷ 2 = 4 remainder 1  
 4 ÷ 2 = 2 remainder 0  
 2 ÷ 2 = 1 remainder 0  
-1 ÷ 2 = 0 remainder 1  
+1 ÷ 2 = 0 remainder 1
 
 Read the remainders from bottom to top:
 
