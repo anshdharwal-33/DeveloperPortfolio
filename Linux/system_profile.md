@@ -8,6 +8,8 @@
 | CPU Model | AMD EPYC 7501 32-Core Processor |
 | CPU Cores | 3 Cores|
 | Total RAM | 3.8Gi |
+| Total RAM | 3.86Gi |
+>>>>>>> 99d837c (docs: correct CPU core count)
 | Available RAM | 2.2Gi |
 | Primary Storage | 3.3G |
 | Storage Type | Virtual disk |
