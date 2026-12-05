@@ -1,3 +1,4 @@
+
 # Ansh Dharwal — Developer Portfolio
 
 **B.Tech Computer Science and Engineering Student**  
@@ -39,7 +40,7 @@ Working with REST APIs, JSON data, and command-line tools.
 My resume and future learning plans.
 
 - [Learning Roadmap](Portfolio/learning_roadmap.md)
-- `Portfolio/resume.pdf` — My technical resume.
+- [Technical Resume](Portfolio/resume.pdf)
 
 ## Technologies and Tools
 
@@ -58,8 +59,8 @@ My resume and future learning plans.
 
 ## Connect With Me
 
-- **GitHub:** https://github.com/anshdharwal-33
-- **LinkedIn:** https://www.linkedin.com/in/ansh-dharwal-90b805430?utm_source=share_via&utm_content=profile&utm_medium=member_android.
+- **GitHub:** [anshdharwal-33](https://github.com/anshdharwal-33)
+- **LinkedIn:** [Ansh Dharwal](https://www.linkedin.com/in/ansh-dharwal-90b805430/)
 
 ## Learning Progress
 
