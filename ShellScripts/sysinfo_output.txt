@@ -1,0 +1,15 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Ansh Dharwal
+Roll Number: 2601010069
+Date: Sat Dec  5 21:44:06 IST 2026
+
+CPU INFORMATION
+
+MEMORY INFORMATION
+
+TOP 3 PROCESSES BY CPU USAGE
+
+Report generated successfully.
+======================================
